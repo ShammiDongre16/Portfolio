@@ -1,0 +1,419 @@
+export default function PortfolioWebsite() {
+  return (
+    <div className="min-h-screen bg-black text-white overflow-x-hidden">
+      {/* Background Effects */}
+      <div className="fixed inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(0,255,255,0.15),_transparent_30%),radial-gradient(circle_at_bottom_left,_rgba(128,0,255,0.15),_transparent_30%)] pointer-events-none" />
+
+      {/* Navbar */}
+      <nav className="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-black/30 border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <h1 className="text-2xl font-bold tracking-wide">Shammi Dongre</h1>
+
+          <div className="hidden md:flex gap-8 text-sm text-gray-300">
+            <a href="#about" className="hover:text-cyan-400 transition">About</a>
+            <a href="#skills" className="hover:text-cyan-400 transition">Skills</a>
+            <a href="#projects" className="hover:text-cyan-400 transition">Projects</a>
+            <a href="#gallery" className="hover:text-cyan-400 transition">Gallery</a>
+            <a href="#travel" className="hover:text-cyan-400 transition">Travel</a>
+            <a href="#contact" className="hover:text-cyan-400 transition">Contact</a>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="relative min-h-screen flex items-center justify-center px-6">
+        <div className="absolute inset-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1974&auto=format&fit=crop"
+            alt="Background"
+            className="w-full h-full object-cover opacity-20"
+          />
+        </div>
+
+        <div className="relative z-10 max-w-5xl text-center">
+          <div className="inline-block px-5 py-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-300 text-sm mb-6 backdrop-blur-md">
+            DevOps Engineer • Cloud Enthusiast • Storyteller
+          </div>
+
+          <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
+            Building Scalable <span className="text-cyan-400">Cloud Systems</span>
+            <br />
+            While Capturing Stories Through Lenses.
+          </h1>
+
+          <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-10">
+            Passionate about DevOps, automation, photography, cinematic storytelling,
+            and travel exploration. Creating technology with precision and memories with emotion.
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <button className="px-8 py-4 rounded-2xl bg-cyan-500 hover:bg-cyan-400 transition text-black font-semibold shadow-2xl shadow-cyan-500/20">
+              View Projects
+            </button>
+
+            <button className="px-8 py-4 rounded-2xl border border-white/20 hover:border-cyan-400 hover:text-cyan-400 transition backdrop-blur-xl bg-white/5">
+              Explore My Journey
+            </button>
+
+            <button className="px-8 py-4 rounded-2xl border border-purple-500/30 hover:border-purple-400 hover:text-purple-300 transition backdrop-blur-xl bg-purple-500/10">
+              Contact Me
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="py-28 px-6">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+          <div>
+            <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-cyan-300 text-sm mb-6">
+              About Me
+            </div>
+
+            <h2 className="text-4xl md:text-5xl font-bold mb-8 leading-tight">
+              A DevOps Engineer Who Blends
+              <span className="text-cyan-400"> Technology </span>
+              with Creativity.
+            </h2>
+
+            <p className="text-gray-300 text-lg leading-relaxed mb-6">
+              I’m Shammi Dongre — a DevOps & Cloud enthusiast focused on building scalable infrastructure,
+              automating deployments, and improving system reliability.
+            </p>
+
+            <p className="text-gray-400 leading-relaxed mb-6">
+              My experience spans AWS, Linux, Docker, Kubernetes, Jenkins, Terraform,
+              CI/CD pipelines, monitoring systems, and cloud automation.
+            </p>
+
+            <p className="text-gray-400 leading-relaxed">
+              Beyond infrastructure and automation, I’m passionate about photography,
+              cinematic videography, storytelling, and travel exploration.
+              I believe technology builds systems while creativity captures emotions.
+            </p>
+          </div>
+
+          <div className="relative">
+            <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 blur-3xl rounded-full" />
+
+            <div className="relative backdrop-blur-2xl bg-white/5 border border-white/10 rounded-3xl p-8 space-y-6">
+              <div>
+                <h3 className="text-xl font-semibold mb-2">Mindset</h3>
+                <p className="text-gray-400">
+                  Disciplined • Curious • Creative • Growth-Oriented
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-semibold mb-2">Passions</h3>
+                <p className="text-gray-400">
+                  Cloud Computing, Cinematic Storytelling, Travel Photography,
+                  Automation & Exploration.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-semibold mb-2">Mission</h3>
+                <p className="text-gray-400">
+                  To create meaningful digital experiences and scalable systems while documenting life through visual storytelling.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Skills Section */}
+      <section id="skills" className="py-28 px-6 bg-white/[0.02]">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-cyan-300 text-sm mb-6">
+              Technical Skills
+            </div>
+
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              Cloud, Automation & Infrastructure
+            </h2>
+
+            <p className="text-gray-400 max-w-3xl mx-auto text-lg">
+              Building scalable, reliable, and modern cloud-native infrastructure solutions.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {[
+              'AWS',
+              'Linux',
+              'Docker',
+              'Kubernetes',
+              'Terraform',
+              'Jenkins',
+              'GitHub Actions',
+              'CI/CD',
+              'Prometheus',
+              'Grafana',
+              'Bash Scripting',
+              'Python'
+            ].map((skill) => (
+              <div
+                key={skill}
+                className="group p-6 rounded-3xl backdrop-blur-xl bg-white/5 border border-white/10 hover:border-cyan-400/40 transition duration-500 hover:-translate-y-2"
+              >
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-r from-cyan-500/20 to-purple-500/20 mb-5" />
+                <h3 className="text-lg font-semibold mb-2">{skill}</h3>
+                <div className="w-full h-2 rounded-full bg-white/10 overflow-hidden">
+                  <div className="h-full w-4/5 bg-gradient-to-r from-cyan-400 to-purple-500" />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Projects Section */}
+      <section id="projects" className="py-28 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-cyan-300 text-sm mb-6">
+              DevOps Projects
+            </div>
+
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              Infrastructure & Automation Showcase
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            {[
+              {
+                title: 'AWS Infrastructure Automation',
+                stack: 'AWS • Terraform • EC2 • IAM • S3',
+                desc: 'Automated scalable cloud infrastructure deployment using Infrastructure as Code principles.'
+              },
+              {
+                title: 'CI/CD Pipeline with Jenkins',
+                stack: 'Jenkins • Docker • GitHub • Linux',
+                desc: 'Built automated deployment pipelines with containerized application delivery.'
+              },
+              {
+                title: 'Kubernetes Deployment Platform',
+                stack: 'Kubernetes • Helm • Docker',
+                desc: 'Designed scalable Kubernetes-based application deployment architecture.'
+              },
+              {
+                title: 'Monitoring Stack Implementation',
+                stack: 'Prometheus • Grafana • Alertmanager',
+                desc: 'Implemented real-time infrastructure monitoring and alerting system.'
+              }
+            ].map((project) => (
+              <div
+                key={project.title}
+                className="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-2xl p-8 hover:border-cyan-400/40 transition duration-500"
+              >
+                <div className="absolute top-0 right-0 w-40 h-40 bg-cyan-500/10 blur-3xl rounded-full" />
+
+                <div className="relative z-10">
+                  <h3 className="text-2xl font-bold mb-4">{project.title}</h3>
+
+                  <p className="text-cyan-300 text-sm mb-4">{project.stack}</p>
+
+                  <p className="text-gray-400 leading-relaxed mb-8">
+                    {project.desc}
+                  </p>
+
+                  <div className="flex gap-4">
+                    <a
+                      href="https://github.com/ShammiDongre16/aws-devops-project"
+                      target="_blank"
+                      className="px-5 py-3 rounded-xl bg-cyan-500 text-black"
+                    >
+                      View Repository
+                    </a>
+
+                    <button className="px-5 py-3 rounded-xl border border-white/10 hover:border-cyan-400 transition">
+                      Architecture
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Gallery Section */}
+      <section id="gallery" className="py-28 px-6 bg-white/[0.02]">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-cyan-300 text-sm mb-6">
+              Photography & Videography
+            </div>
+
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              Capturing Stories Beyond Technology
+            </h2>
+          </div>
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="rounded-3xl w-full border border-white/10"
+        >
+          <source src="/videos/reel1.mp4" type="video/mp4" />
+        </video>
+          <div className="columns-1 md:columns-3 gap-6 space-y-6">
+            {[
+              "/images/travel1.jpg",
+              "/images/travel2.jpg",
+              "/images/photo1.jpg",
+              "/images/video-thumb1.jpg"
+            ].map((image, index) => (
+              <div
+                key={index}
+                className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 group"
+              >
+                <img
+                  src={image}
+                  alt="Gallery"
+                  className="w-full object-cover group-hover:scale-110 transition duration-700"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Travel Stories */}
+      <section id="travel" className="py-28 px-6">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-cyan-300 text-sm mb-6">
+              Travel Stories
+            </div>
+
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              Journeys That Built Perspectives
+            </h2>
+          </div>
+
+          <div className="space-y-10">
+            {[
+              {
+                place: 'Mountains & Nature',
+                text: 'Every journey teaches patience, perspective, and the beauty of slowing down.'
+              },
+              {
+                place: 'Street Photography',
+                text: 'Real stories exist in ordinary places waiting to be observed.'
+              },
+              {
+                place: 'Cinematic Travel Reels',
+                text: 'Capturing emotions through motion, lighting, and storytelling.'
+              }
+            ].map((story) => (
+              <div
+                key={story.place}
+                className="backdrop-blur-2xl bg-white/5 border border-white/10 rounded-3xl p-8 hover:border-cyan-400/30 transition"
+              >
+                <h3 className="text-2xl font-bold mb-4">{story.place}</h3>
+                <p className="text-gray-400 leading-relaxed text-lg">
+                  {story.text}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Interests */}
+      <section className="py-28 px-6 bg-white/[0.02]">
+        <div className="max-w-7xl mx-auto text-center">
+          <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-cyan-300 text-sm mb-6">
+            Interests
+          </div>
+
+          <h2 className="text-4xl md:text-5xl font-bold mb-16">
+            Beyond Infrastructure & Code
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-4">
+            {[
+              'Technology',
+              'Automation',
+              'Cinematography',
+              'Editing',
+              'Storytelling',
+              'Fitness',
+              'Exploration',
+              'Continuous Learning'
+            ].map((interest) => (
+              <div
+                key={interest}
+                className="px-6 py-4 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-400/40 hover:-translate-y-1 transition"
+              >
+                {interest}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-28 px-6">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-cyan-300 text-sm mb-6">
+            Contact
+          </div>
+
+          <h2 className="text-4xl md:text-6xl font-bold mb-8 leading-tight">
+            Let’s Build, Create & Explore
+            <span className="text-cyan-400"> Something Meaningful </span>
+            Together.
+          </h2>
+
+          <p className="text-gray-400 text-lg leading-relaxed mb-12 max-w-2xl mx-auto">
+            Whether it’s cloud infrastructure, automation, creative collaborations,
+            or travel storytelling — I’m always open to meaningful conversations and opportunities.
+          </p>
+
+          <div className="grid md:grid-cols-2 gap-6 mb-12">
+            <input
+              type="text"
+              placeholder="Your Name"
+              className="p-4 rounded-2xl bg-white/5 border border-white/10 outline-none focus:border-cyan-400"
+            />
+
+            <input
+              type="email"
+              placeholder="Your Email"
+              className="p-4 rounded-2xl bg-white/5 border border-white/10 outline-none focus:border-cyan-400"
+            />
+          </div>
+
+          <textarea
+            rows="6"
+            placeholder="Your Message"
+            className="w-full p-4 rounded-2xl bg-white/5 border border-white/10 outline-none focus:border-cyan-400 mb-8"
+          />
+
+          <button className="px-10 py-4 rounded-2xl bg-cyan-500 text-black font-semibold hover:bg-cyan-400 transition shadow-2xl shadow-cyan-500/20">
+            Send Message
+          </button>
+
+          <div className="flex justify-center gap-8 mt-16 text-gray-400">
+            <a href="https://github.com/ShammiDongre16" target="_blank"> GitHub</a
+            <a href="https://linkedin.com/in/ShammiDongre" target="_blank">LinkedIn</a>
+            <a href="https://instagram.com/Shammi.dongre" target="_blank">Instagram</a>
+            <a href="#" className="hover:text-cyan-400 transition">Email</a>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-white/10 py-8 text-center text-gray-500 text-sm">
+        © 2026 Shammi Dongre • DevOps Engineer • Creative Storyteller
+      </footer>
+    </div>
+  )
+}
